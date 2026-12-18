@@ -1,0 +1,54 @@
+{
+  "name": "goldendict-ng",
+  "version": "0.1.0",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "description": "Local-first multi-dictionary reference studio adapted from GPL-3.0 GoldenDict-ng, featuring instant prefix/substring/full-text & morphological lemmatization lookup across toggleable sources, IPA phonetics, Web Speech audio, clickable word cross-references, etymology trees, DSL/StarDict-TSV/JSON import, Anki-ready Vocabulary Notebook export, on-demand Nimi AI Lexicon & Nuance Tutor, and cross-app lexicon integration.",
+  "author": "Konstantin Isakov, xiaoyifang and GoldenDict-ng contributors; Nimi adaptation contributors",
+  "homepage": "https://github.com/nimiplatform/goldendict-ng",
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=24.24.0 <25.0.0",
+    "pnpm": ">=10.34.9"
+  },
+  "scripts": {
+    "dev": "nimi-app dev --shell electron",
+    "dev:shell": "nimi-app dev",
+    "dev:renderer": "node ./node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4506 --strictPort",
+    "dev:web": "node ./node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4506 --strictPort",
+    "build": "vite build",
+    "build:web": "vite build --mode web --outDir dist-web",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:app": "vitest run",
+    "sync": "nimi-app sync",
+    "check": "nimi-app check",
+    "pack": "nimi-app pack"
+  },
+  "dependencies": {
+    "@nimiplatform/app-shell": "^0.26.0",
+    "@nimiplatform/sdk": "^0.26.0",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@nimiplatform/app-tools": "^0.17.0",
+    "@nimiplatform/nimi-coding": "^0.7.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.1.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

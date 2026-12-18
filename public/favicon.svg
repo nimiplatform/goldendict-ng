@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gdCover" x1="8" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="gdPageL" x1="12" y1="14" x2="32" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+    <linearGradient id="gdPageR" x1="32" y1="14" x2="52" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="10" width="56" height="44" rx="8" fill="url(#gdCover)" />
+  <path d="M10 15C18 13 26 15 32 19V50C26 46 18 44 10 46V15Z" fill="url(#gdPageL)" />
+  <path d="M54 15C46 13 38 15 32 19V50C38 46 46 44 54 46V15Z" fill="url(#gdPageR)" />
+  <path d="M32 19V50" stroke="#d97706" stroke-width="2" />
+  <path d="M15 24H26M15 30H25M15 36H23" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" opacity="0.7" />
+  <path d="M38 24H49M38 30H48M38 36H45" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" opacity="0.7" />
+  <circle cx="32" cy="52" r="4" fill="#f59e0b" stroke="#92400e" stroke-width="1.5" />
+</svg>

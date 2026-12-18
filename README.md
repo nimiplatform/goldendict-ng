@@ -1,54 +1,30 @@
-# GoldenDict-ng
+# GoldenDict-ng (Nimi App)
 
-[![Crowdin](https://badges.crowdin.net/goldendict-ng/localized.svg)](https://crowdin.com/project/goldendict-ng)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=xiaoyifang_goldendict-ng&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=xiaoyifang_goldendict-ng)
-[![Build](https://github.com/xiaoyifang/goldendict-ng/actions/workflows/PR-check-cmake.yml/badge.svg)](https://github.com/xiaoyifang/goldendict-ng/actions/workflows/PR-check-cmake.yml)
+Local-first multi-dictionary reference studio adapted from [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng) for Nimi (`managed-web` + `web`).
 
-GoldenDict-ng is an advanced dictionary lookup program, supporting [many formats](https://xiaoyifang.github.io/goldendict-ng/dictformats/).
+## Highlights
 
-| Linux | Windows | macOS |
-|--|--|--|
-| [<img src="website/docs/img/linux_genshin.webp" width="500"/>](https://xiaoyifang.github.io/goldendict-ng/) | [<img src="website/docs/img/windows_white.webp" width="500"/>](https://xiaoyifang.github.io/goldendict-ng/) | [<img src="website/docs/img/mac_black.webp" width="500"/>](https://xiaoyifang.github.io/goldendict-ng/) |
+- **Multi-Dictionary Aggregated Lookup**: Prefix, substring, full-text, and morphological lemmatization (`running → run`, `matrices → matrix`, CJK headwords) across five curated toggleable sources (36 pre-loaded multilingual entries).
+- **Rich Reference Reader**: IPA phonetics, Web Speech pronunciation with clean fallback, numbered bilingual senses, clickable cross-references inside definitions, word families, synonyms/antonyms, and visual etymology trees.
+- **Custom Import & Vocabulary Notebook**: Import `.dsl`, `.tsv`, and `.json` glossaries; bookmark headwords with personal notes; export Anki-ready `.tsv` or `.json`.
+- **Nimi v2 Non-Intrusive Integration**:
+  - Guest-preview local-first startup with zero permanent Nimi status bars or banners.
+  - On-demand **AI Lexicon & Nuance Tutor** drawer (`lexicon_tutor` slot) with 1-click local save.
+  - Cross-app integration provider `io.github.nimiplatform.goldendict_ng.lexicon.v1` (`lexicon.lookup`, `lexicon.list_saved`).
 
-[Download & Install](https://xiaoyifang.github.io/goldendict-ng/install/)
+## Development
 
-[Documentation](https://xiaoyifang.github.io/goldendict-ng/)
-
-[Bug reporting in issue tracker](https://github.com/xiaoyifang/goldendict-ng/issues)
-
-[General discussions](https://github.com/xiaoyifang/goldendict-ng/discussions)
-
-# Some features compared to the original GoldenDict
-
-- webengine with latest html/css feature support
-- support >4GB dictionary
-- support highdpi screen resolution
-- built with xapian as fulltext engine
-- support latest Qt6
-- scalable index architecture: B-tree headword cache + Xapian suffix indexing, handling tens of millions of entries with sub-second lookup and incremental full-text rebuild
-- Anki integration
-- dark theme
-- daily auto release support
-- lots of bug fixes and improvements
-- general code improvements for easier development
-
-## Help GoldenDict's Development
-
-GoldenDict is developed by volunteers.
-
-All kinds of help like answering questions, bug reporting, testing, translation and coding are welcomed.
-
-To translate the interface, you can use the Crowdin <https://crowdin.com/project/goldendict-ng>
-
-To start development, check out [developer guide](https://xiaoyifang.github.io/goldendict-ng/developer/)
-
+```bash
+pnpm install
+pnpm exec nimi-app sync
+pnpm run dev:web
+pnpm test
+pnpm run build
+pnpm run build:web
+pnpm exec nimi-app check --json
+pnpm exec nimi-app pack --target desktop-universal --json
+```
 
 ## License
 
-This project is licensed under the <b>GNU GPLv3+</b> license, a copy of which can be found in the `LICENSE.txt` file.
-
-## History
-
-The original project was developed at <http://goldendict.org/> and <https://github.com/goldendict/goldendict>.
-
-
+Licensed under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)**. See [LICENSE](./LICENSE) and [LICENSE.txt](./LICENSE.txt). Original GoldenDict copyright © 2008–2012 Konstantin Isakov; GoldenDict-ng maintained by xiaoyifang and contributors.
